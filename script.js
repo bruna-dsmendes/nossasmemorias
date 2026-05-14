@@ -1,7 +1,7 @@
 // =============================================
 // CONFIGURAÇÕES — altere aqui
 // =============================================
-const SENHA_ADMIN  = '30052024';          // ✏️ Mude para sua senha
+const senha_admin = ENV.SENHA_ADMIN; //✏️ Mude para sua senha
 const DATA_INICIO  = new Date('2024-05-30T00:00:00'); // ✏️ Data do relacionamento
 
 // =============================================
@@ -86,7 +86,7 @@ function fecharAdmin() {
 
 function verificarSenha() {
     const val = document.getElementById('admin-senha').value;
-    if (val === SENHA_ADMIN) {
+    if (val === senha_admin) {
         document.getElementById('admin-login').classList.add('hidden');
         document.getElementById('admin-painel').classList.remove('hidden');
         renderAdminListas();
