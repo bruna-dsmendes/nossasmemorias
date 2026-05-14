@@ -4,6 +4,7 @@
 const senha_admin = ENV.SENHA_ADMIN; //✏️ Mude para sua senha
 const DATA_INICIO  = new Date('2024-05-30T00:00:00'); // ✏️ Data do relacionamento
 
+
 // =============================================
 // TELA DE ABERTURA
 // =============================================
