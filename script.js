@@ -1,7 +1,6 @@
 // =============================================
 // CONFIGURAÇÕES — altere aqui
 // =============================================
-const senha_admin = ENV.SENHA_ADMIN; //✏️ Mude para sua senha
 const DATA_INICIO  = new Date('2024-05-30T00:00:00'); // ✏️ Data do relacionamento
 
 
@@ -85,14 +84,30 @@ function fecharAdmin() {
     document.getElementById('admin-overlay').classList.add('hidden');
 }
 
-function verificarSenha() {
+async function verificarSenha() {
     const val = document.getElementById('admin-senha').value;
-    if (val === senha_admin) {
-        document.getElementById('admin-login').classList.add('hidden');
-        document.getElementById('admin-painel').classList.remove('hidden');
-        renderAdminListas();
-    } else {
+    const btnEntrar = document.querySelector('#admin-login button');
+    btnEntrar.disabled = true;
+
+    try {
+        const resp = await fetch('/api/verify-admin', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ password: val }),
+        });
+
+        if (resp.ok) {
+            sessionStorage.setItem('admin_session', '1');
+            document.getElementById('admin-login').classList.add('hidden');
+            document.getElementById('admin-painel').classList.remove('hidden');
+            renderAdminListas();
+        } else {
+            document.getElementById('admin-erro').classList.remove('hidden');
+        }
+    } catch {
         document.getElementById('admin-erro').classList.remove('hidden');
+    } finally {
+        btnEntrar.disabled = false;
     }
 }
 
