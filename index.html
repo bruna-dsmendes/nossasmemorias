@@ -3,146 +3,220 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Feliz Aniversário, Meu Amor ❤️</title>
+    <title>Nossa história ❤️ — Hogwarts</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<!-- Estrelinhas mágicas de fundo -->
+<div class="stars" id="stars"></div>
+
 <!-- ===================== TELA DE ABERTURA ===================== -->
 <div id="envelope">
     <div class="letter">
-        <h1>Feliz aniversário amooor! 🎉</h1>
+        <div class="letter-crest">
+            <span class="crest-slytherin">🐍</span>
+            <span class="crest-hogwarts">⚡</span>
+            <span class="crest-ravenclaw">🦅</span>
+        </div>
+        <div class="letter-ornament">✦ ·· HOGWARTS ·· ✦</div>
+        <h1>Feliz aniversário amooor!</h1>
+        <div class="letter-ornament">— ✦ —</div>
         <h2>Preparei uma surpresa para você, espero que goste, porque eu QUASE enlouqueci, mas eu também me diverti muito fazendo rs</h2>
         <p>Sou muito feliz por ter você na minha vida, obrigada por me aturar, e que mantenha na sua cabeça a ideia de continuar comigo rs.
         Obrigada por todas as aventuras, por todos os boras, e por todas as vezes que me deu espaço para assimilar tudo que eu estava sentindo. Obrigada por entender minha maluquice, meus exageros, meus surtos repentinos, meus gostos totalmente diferentes dos seus, e meu gosto por só querer jogar guitarhero quando você quer me mostrar o mundo completo dos jogos online</p>
-        <p>ENTÃO... TÁ PREPARADO?</p>
-        <button id="btn-abrir">Abrir ❤️</button>
+        <p class="hp-quote"><em>"Wit beyond measure is man's greatest treasure."</em><br><small>— Corvinal</small></p>
+        <p><strong>ENTÃO... TÁ PREPARADO?</strong></p>
+        <button id="btn-abrir">✨ Abrir a carta de Hogwarts ❤️</button>
+        <div class="letter-ornament" style="margin-top:20px">🐍 · · · 🦅</div>
     </div>
 </div>
 
-<!-- ===================== MENU DE NAVEGAÇÃO ===================== -->
+<!-- ===================== MENU ===================== -->
 <nav id="menu">
-    <div class="menu-logo">❤️ Nós dois</div>
+    <div class="menu-logo">⚡ Nós dois</div>
     <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
     <ul class="menu-links" id="menu-links">
-        <li><a href="#inicio">🏠 Início</a></li>
-        <li><a href="#momentos">📸 Momentos</a></li>
-        <li><a href="#videos">🎥 Vídeos</a></li>
-        <li><a href="#datas">🗓️ Datas especiais</a></li>
-        <li><a href="#diario">📖 Nosso diário</a></li>
+        <li><a href="#inicio">🏰 Início</a></li>
+        <li><a href="#momentos">🖼️ Momentos</a></li>
+        <li><a href="#videos">🎞️ Vídeos</a></li>
+        <li><a href="#datas">📜 Crônicas</a></li>
+        <li><a href="#diario">📖 Diário</a></li>
     </ul>
 </nav>
 
-<!-- ===================== HEADER / INÍCIO ===================== -->
+<!-- ===================== HEADER ===================== -->
 <header id="inicio">
-    <h1>Meu velhinho ranzinza</h1>
-    <p>Hoje o dia é todinho seu!</p>
-    <div class="contador" id="contador"></div>
+    <div class="header-houses">
+        <span class="house-badge slytherin">🐍<br><small>Sonserina</small></span>
+        <div class="header-center">
+            <div class="header-bolt">⚡</div>
+            <h1>Meu velhinho ranzinza</h1>
+            <p class="header-sub">Hoje o dia é todinho seu, bruxo!</p>
+            <div class="contador" id="contador"></div>
+        </div>
+        <span class="house-badge ravenclaw">🦅<br><small>Corvinal</small></span>
+    </div>
+    <div class="header-divider">🐍 &nbsp;·&nbsp; ⚡ &nbsp;·&nbsp; 🦅 &nbsp;·&nbsp; ✨ &nbsp;·&nbsp; 🐍</div>
 </header>
 
 <!-- ===================== GALERIA ===================== -->
 <section class="gallery" id="momentos">
-    <h2>Nossos momentos ❤️</h2>
-    <div class="photo-grid" id="photo-grid">
-        <!-- Fotos estáticas originais -->
-        <img src="foto1.jpg"  alt="Foto casal 1"  onerror="this.style.display='none'">
-        <img src="foto2.jpg"  alt="Foto casal 2"  onerror="this.style.display='none'">
-        <img src="foto3.jpg"  alt="Foto casal 3"  onerror="this.style.display='none'">
-        <img src="foto4.jpg"  alt="Foto casal 4"  onerror="this.style.display='none'">
-        <img src="foto5.jpg"  alt="Foto casal 5"  onerror="this.style.display='none'">
-        <img src="foto6.jpg"  alt="Foto casal 6"  onerror="this.style.display='none'">
-        <img src="foto7.jpg"  alt="Foto casal 7"  onerror="this.style.display='none'">
-        <img src="foto8.jpg"  alt="Foto casal 8"  onerror="this.style.display='none'">
-        <img src="foto9.jpg"  alt="Foto casal 9"  onerror="this.style.display='none'">
-        <img src="foto10.jpg" alt="Foto casal 10" onerror="this.style.display='none'">
-        <img src="foto11.jpg" alt="Foto casal 11" onerror="this.style.display='none'">
-        <img src="foto12.jpg" alt="Foto casal 12" onerror="this.style.display='none'">
-        <img src="foto13.jpg" alt="Foto casal 13" onerror="this.style.display='none'">
-        <img src="foto14.jpg" alt="Foto casal 14" onerror="this.style.display='none'">
-        <img src="foto15.jpg" alt="Foto casal 15" onerror="this.style.display='none'">
-        <img src="foto16.jpg" alt="Foto casal 16" onerror="this.style.display='none'">
-        <img src="foto17.jpg" alt="Foto casal 17" onerror="this.style.display='none'">
-        <img src="foto18.jpg" alt="Foto casal 18" onerror="this.style.display='none'">
-        <img src="foto19.jpg" alt="Foto casal 19" onerror="this.style.display='none'">
-        <img src="foto20.jpg" alt="Foto casal 20" onerror="this.style.display='none'">
-        <img src="foto21.jpg" alt="Foto casal 21" onerror="this.style.display='none'">
-        <img src="foto22.jpg" alt="Foto casal 22" onerror="this.style.display='none'">
-        <img src="foto23.jpg" alt="Foto casal 23" onerror="this.style.display='none'">
-        <img src="foto24.jpg" alt="Foto casal 24" onerror="this.style.display='none'">
-        <img src="foto25.jpg" alt="Foto casal 25" onerror="this.style.display='none'">
-        <img src="foto26.jpg" alt="Foto casal 26" onerror="this.style.display='none'">
-        <img src="foto27.jpg" alt="Foto casal 27" onerror="this.style.display='none'">
-        <img src="foto28.jpg" alt="Foto casal 28" onerror="this.style.display='none'">
-        <img src="foto29.jpg" alt="Foto casal 29" onerror="this.style.display='none'">
-        <img src="foto30.jpg" alt="Foto casal 30" onerror="this.style.display='none'">
-        <img src="foto31.jpg" alt="Foto casal 30" onerror="this.style.display='none'">
-        <img src="foto32.jpg" alt="Foto casal 30" onerror="this.style.display='none'">
-        <img src="foto33.jpg" alt="Foto casal 30" onerror="this.style.display='none'">
-        <img src="foto34.jpg" alt="Foto casal 30" onerror="this.style.display='none'">
-        <img src="foto35.jpg" alt="Foto casal 30" onerror="this.style.display='none'">
-        <img src="foto36.jpg" alt="Foto casal 30" onerror="this.style.display='none'">
-        <img src="foto37.jpg" alt="Foto casal 30" onerror="this.style.display='none'">
-        <img src="foto38.jpg" alt="Foto casal 30" onerror="this.style.display='none'">
-        <img src="foto39.jpg" alt="Foto casal 30" onerror="this.style.display='none'">
+    <div class="secao-titulo">
+        <div class="secao-ornamento slytherin-color">🐍</div>
+        <h2>Retratos encantados</h2>
+        <div class="secao-ornamento ravenclaw-color">🦅</div>
+    </div>
+    <p class="secao-subtitulo">Nossas memórias imortalizadas como pinturas de Hogwarts ✨</p>
 
+    <div class="carousel-wrapper">
+        <button class="carousel-btn carousel-prev" id="carousel-prev" aria-label="Anterior">&#8249;</button>
+        <div class="carousel-track-container">
+            <div class="carousel-track" id="carousel-track"></div>
+        </div>
+        <button class="carousel-btn carousel-next" id="carousel-next" aria-label="Próxima">&#8250;</button>
+    </div>
+    <div class="carousel-dots" id="carousel-dots"></div>
+    <p class="carousel-hint">Clique em qualquer retrato para contemplar ✨</p>
 
-        <!-- Fotos adicionadas pelo painel admin serão inseridas aqui pelo JS -->
+    <div id="photo-grid" style="display:none">
+        <img src="foto1.jpg"  alt="Foto casal 1"  onerror="this.dataset.broken='1'">
+        <img src="foto2.jpg"  alt="Foto casal 2"  onerror="this.dataset.broken='1'">
+        <img src="foto3.jpg"  alt="Foto casal 3"  onerror="this.dataset.broken='1'">
+        <img src="foto4.jpg"  alt="Foto casal 4"  onerror="this.dataset.broken='1'">
+        <img src="foto5.jpg"  alt="Foto casal 5"  onerror="this.dataset.broken='1'">
+        <img src="foto6.jpg"  alt="Foto casal 6"  onerror="this.dataset.broken='1'">
+        <img src="foto7.jpg"  alt="Foto casal 7"  onerror="this.dataset.broken='1'">
+        <img src="foto8.jpg"  alt="Foto casal 8"  onerror="this.dataset.broken='1'">
+        <img src="foto9.jpg"  alt="Foto casal 9"  onerror="this.dataset.broken='1'">
+        <img src="foto10.jpg" alt="Foto casal 10" onerror="this.dataset.broken='1'">
+        <img src="foto11.jpg" alt="Foto casal 11" onerror="this.dataset.broken='1'">
+        <img src="foto12.jpg" alt="Foto casal 12" onerror="this.dataset.broken='1'">
+        <img src="foto13.jpg" alt="Foto casal 13" onerror="this.dataset.broken='1'">
+        <img src="foto14.jpg" alt="Foto casal 14" onerror="this.dataset.broken='1'">
+        <img src="foto15.jpg" alt="Foto casal 15" onerror="this.dataset.broken='1'">
+        <img src="foto16.jpg" alt="Foto casal 16" onerror="this.dataset.broken='1'">
+        <img src="foto17.jpg" alt="Foto casal 17" onerror="this.dataset.broken='1'">
+        <img src="foto18.jpg" alt="Foto casal 18" onerror="this.dataset.broken='1'">
+        <img src="foto19.jpg" alt="Foto casal 19" onerror="this.dataset.broken='1'">
+        <img src="foto20.jpg" alt="Foto casal 20" onerror="this.dataset.broken='1'">
+        <img src="foto21.jpg" alt="Foto casal 21" onerror="this.dataset.broken='1'">
+        <img src="foto22.jpg" alt="Foto casal 22" onerror="this.dataset.broken='1'">
+        <img src="foto23.jpg" alt="Foto casal 23" onerror="this.dataset.broken='1'">
+        <img src="foto24.jpg" alt="Foto casal 24" onerror="this.dataset.broken='1'">
+        <img src="foto25.jpg" alt="Foto casal 25" onerror="this.dataset.broken='1'">
+        <img src="foto26.jpg" alt="Foto casal 26" onerror="this.dataset.broken='1'">
+        <img src="foto27.jpg" alt="Foto casal 27" onerror="this.dataset.broken='1'">
+        <img src="foto28.jpg" alt="Foto casal 28" onerror="this.dataset.broken='1'">
+        <img src="foto29.jpg" alt="Foto casal 29" onerror="this.dataset.broken='1'">
+        <img src="foto30.jpg" alt="Foto casal 30" onerror="this.dataset.broken='1'">
+        <img src="foto31.jpg" alt="Foto casal 31" onerror="this.dataset.broken='1'">
+        <img src="foto32.jpg" alt="Foto casal 32" onerror="this.dataset.broken='1'">
+        <img src="foto33.jpg" alt="Foto casal 33" onerror="this.dataset.broken='1'">
+        <img src="foto34.jpg" alt="Foto casal 34" onerror="this.dataset.broken='1'">
+        <img src="foto35.jpg" alt="Foto casal 35" onerror="this.dataset.broken='1'">
+        <img src="foto36.jpg" alt="Foto casal 36" onerror="this.dataset.broken='1'">
+        <img src="foto37.jpg" alt="Foto casal 37" onerror="this.dataset.broken='1'">
+        <img src="foto38.jpg" alt="Foto casal 38" onerror="this.dataset.broken='1'">
+        <img src="foto39.jpg" alt="Foto casal 39" onerror="this.dataset.broken='1'">
     </div>
 </section>
 
+<!-- ===================== LIGHTBOX FOTOS ===================== -->
+<div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button class="lb-close" id="lb-close" aria-label="Fechar">✕</button>
+    <button class="lb-nav lb-prev" id="lb-prev" aria-label="Anterior">&#8249;</button>
+    <div class="lb-img-wrap">
+        <img id="lb-img" src="" alt="Foto ampliada">
+        <div class="lb-legenda" id="lb-legenda"></div>
+        <div class="lb-counter" id="lb-counter"></div>
+    </div>
+    <button class="lb-nav lb-next" id="lb-next" aria-label="Próxima">&#8250;</button>
+</div>
+
 <!-- ===================== VÍDEOS ===================== -->
 <section class="video-section" id="videos">
-    <h2>Eu adoro essas memórias, espero que se divirta lembrando delas também 🎥</h2>
-    <div class="video-container"><video controls><source src="video1.mp4"  type="video/mp4">Seu navegador não suporta vídeos.</video></div>
-    <div class="video-container"><video controls><source src="video.mp4"   type="video/mp4">Seu navegador não suporta vídeos.</video></div>
-    <div class="video-container"><video controls><source src="video2.mp4"  type="video/mp4">Seu navegador não suporta vídeos.</video></div>
-    <div class="video-container"><video controls><source src="video3.mp4"  type="video/mp4">Seu navegador não suporta vídeos.</video></div>
-    <div class="video-container"><video controls><source src="video4.mp4"  type="video/mp4">Seu navegador não suporta vídeos.</video></div>
-    <div class="video-container"><video controls><source src="video5.mp4"  type="video/mp4">Seu navegador não suporta vídeos.</video></div>
-    <div class="video-container"><video controls><source src="video6.mp4"  type="video/mp4">Seu navegador não suporta vídeos.</video></div>
-    <div class="video-container"><video controls><source src="video7.mp4"  type="video/mp4">Seu navegador não suporta vídeos.</video></div>
-    <div class="video-container"><video controls><source src="video8.mp4"  type="video/mp4">Seu navegador não suporta vídeos.</video></div>
-    <div class="video-container"><video controls><source src="video10.mp4" type="video/mp4">Seu navegador não suporta vídeos.</video></div>
-    <div class="video-container"><video controls><source src="video11.mp4" type="video/mp4">Seu navegador não suporta vídeos.</video></div>
-    <div class="video-container"><video controls><source src="video12.mp4" type="video/mp4">Seu navegador não suporta vídeos.</video></div>
+    <div class="secao-titulo">
+        <div class="secao-ornamento ravenclaw-color">🦅</div>
+        <h2>Pensieve de memórias</h2>
+        <div class="secao-ornamento slytherin-color">🐍</div>
+    </div>
+    <p class="secao-subtitulo">Memórias guardadas como no Pensieve de Dumbledore 🎥</p>
+
+    <div class="carousel-wrapper">
+        <button class="carousel-btn carousel-prev" id="vid-prev" aria-label="Anterior">&#8249;</button>
+        <div class="carousel-track-container">
+            <div class="carousel-track" id="vid-track"></div>
+        </div>
+        <button class="carousel-btn carousel-next" id="vid-next" aria-label="Próxima">&#8250;</button>
+    </div>
+    <div class="carousel-dots" id="vid-dots"></div>
+    <p class="carousel-hint">Clique para mergulhar na memória 🔮</p>
+
+    <div id="video-grid" style="display:none">
+        <video data-src="video1.mp4"  data-legenda="Memória I"   muted preload="metadata"></video>
+        <video data-src="video.mp4"   data-legenda="Memória II"  muted preload="metadata"></video>
+        <video data-src="video2.mp4"  data-legenda="Memória III" muted preload="metadata"></video>
+        <video data-src="video3.mp4"  data-legenda="Memória IV"  muted preload="metadata"></video>
+        <video data-src="video4.mp4"  data-legenda="Memória V"   muted preload="metadata"></video>
+        <video data-src="video5.mp4"  data-legenda="Memória VI"  muted preload="metadata"></video>
+        <video data-src="video6.mp4"  data-legenda="Memória VII" muted preload="metadata"></video>
+        <video data-src="video7.mp4"  data-legenda="Memória VIII" muted preload="metadata"></video>
+        <video data-src="video8.mp4"  data-legenda="Memória IX"  muted preload="metadata"></video>
+        <video data-src="video10.mp4" data-legenda="Memória X"   muted preload="metadata"></video>
+        <video data-src="video11.mp4" data-legenda="Memória XI"  muted preload="metadata"></video>
+        <video data-src="video12.mp4" data-legenda="Memória XII" muted preload="metadata"></video>
+    </div>
 </section>
 
-<!-- ===================== DATAS ESPECIAIS ===================== -->
+<!-- ===================== LIGHTBOX VÍDEO ===================== -->
+<div id="vid-lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button class="lb-close" id="vlb-close" aria-label="Fechar">✕</button>
+    <button class="lb-nav lb-prev" id="vlb-prev" aria-label="Anterior">&#8249;</button>
+    <div class="lb-img-wrap">
+        <video id="vlb-video" controls playsinline>Seu navegador não suporta vídeos.</video>
+        <div class="lb-legenda" id="vlb-legenda"></div>
+        <div class="lb-counter" id="vlb-counter"></div>
+    </div>
+    <button class="lb-nav lb-next" id="vlb-next" aria-label="Próxima">&#8250;</button>
+</div>
+
+<!-- ===================== DATAS ===================== -->
 <section id="datas">
-    <h2>🗓️ Nossas datas especiais</h2>
+    <div class="secao-titulo">
+        <div class="secao-ornamento slytherin-color">🐍</div>
+        <h2>Crônicas do nosso reino</h2>
+        <div class="secao-ornamento ravenclaw-color">🦅</div>
+    </div>
     <p class="secao-subtitulo">Cada data que marcou a nossa história ❤️</p>
     <div class="datas-grid" id="datas-grid">
-        <!-- Cards fixos -->
-
-         <div class="data-card">
-            <div class="data-emoji">🎂</div>
+        <div class="data-card slytherin-card">
+            <div class="data-emoji">💬</div>
             <div class="data-info">
                 <span class="data-titulo">Nossa primeira conversa</span>
                 <span class="data-data">26 de abril de 2024</span>
                 <span class="data-desc">Eu disse que você estava dando em cima de mim e me chamaram de doida rs</span>
             </div>
- </div>
-
-            
-<div class="data-card">
+        </div>
+        <div class="data-card ravenclaw-card">
             <div class="data-emoji">💑</div>
             <div class="data-info">
-                <span class="data-titulo">A gente se beijou... </span>
+                <span class="data-titulo">A gente se beijou...</span>
                 <span class="data-data">27 de abril de 2024</span>
                 <span class="data-desc">O dia que tudo começou 🥹</span>
- </div>
-
             </div>
-
-        <div class="data-card">
-            <div class="data-emoji">💑</div>
+        </div>
+        <div class="data-card slytherin-card">
+            <div class="data-emoji">💍</div>
             <div class="data-info">
                 <span class="data-titulo">Você me pediu em namoro 🥹</span>
                 <span class="data-data">30 de maio de 2024</span>
                 <span class="data-desc">O dia que eu pensei "esse menino é doido"</span>
             </div>
         </div>
-        <div class="data-card">
+        <div class="data-card ravenclaw-card">
             <div class="data-emoji">🎂</div>
             <div class="data-info">
                 <span class="data-titulo">Seu aniversário</span>
@@ -150,7 +224,7 @@
                 <span class="data-desc">O dia em que o mundo ganhou você!</span>
             </div>
         </div>
-        <div class="data-card">
+        <div class="data-card slytherin-card">
             <div class="data-emoji">💝</div>
             <div class="data-info">
                 <span class="data-titulo">Dia dos Namorados</span>
@@ -158,51 +232,50 @@
                 <span class="data-desc">Fizemos a nossa primeira viagem além de MG/SP ❤️</span>
             </div>
         </div>
-        <div class="data-card">
+        <div class="data-card ravenclaw-card">
             <div class="data-emoji">🎄</div>
             <div class="data-info">
-                <span class="data-titulo">Nosso primeiro fim de ano como namorados rs</span>
+                <span class="data-titulo">Nosso primeiro fim de ano como namorados</span>
                 <span class="data-data">25 de dezembro de 2024</span>
                 <span class="data-desc">A primeira de muitas celebrações ✨</span>
             </div>
         </div>
-        <div class="data-card">
-            <div class="data-emoji">🎆</div>
+        <div class="data-card slytherin-card">
+            <div class="data-emoji">🗺️</div>
             <div class="data-info">
                 <span class="data-titulo">Nossa primeira viagem longa com as crianças ✨</span>
                 <span class="data-data">18 de janeiro de 2026</span>
                 <span class="data-desc">Que loucura divertida 🥂</span>
             </div>
         </div>
-        <!-- Datas adicionadas pelo painel serão inseridas aqui -->
     </div>
 </section>
 
-<!-- ===================== NOSSO DIÁRIO ===================== -->
+<!-- ===================== DIÁRIO ===================== -->
 <section id="diario">
-    <h2>📖 Nosso diário</h2>
+    <div class="secao-titulo">
+        <div class="secao-ornamento ravenclaw-color">🦅</div>
+        <h2>Diário encantado</h2>
+        <div class="secao-ornamento slytherin-color">🐍</div>
+    </div>
     <p class="secao-subtitulo">Memórias que vou guardando ao longo do tempo sobre nós ❤️</p>
     <div class="diario-lista" id="diario-lista">
-        <!-- Entradas do diário adicionadas pelo painel aparecem aqui -->
-        <p class="diario-vazio" id="diario-vazio">As memórias que você adicionar aparecerão aqui ❤️</p>
+        <p class="diario-vazio" id="diario-vazio">As memórias que você adicionar aparecerão aqui ✨</p>
     </div>
 </section>
 
 <!-- ===================== FOOTER ===================== -->
 <footer>
-    <p>Que tenhamos muitas e muitas histórias para contar e guardar❤️</p>
-    <!-- Botão secreto de admin (clique 5x no coração para abrir) -->
-    <span id="admin-trigger" title="admin" style="cursor:pointer;opacity:0.3;font-size:0.7em;user-select:none;">⚙️</span>
+    <div class="footer-houses">🐍 &nbsp; ⚡ &nbsp; 🦅</div>
+    <p class="footer-quote">"Until the very end."</p>
+    <p>Que tenhamos muitas e muitas histórias para contar e guardar ❤️</p>
+    <span id="admin-trigger" title="admin" style="cursor:pointer;opacity:0.2;font-size:0.7em;user-select:none;">⚙️</span>
 </footer>
 
-<!-- Áudio de fundo -->
-<audio id="bg-music" loop>
-    <source src="musica.mp3" type="audio/mpeg">
-</audio>
+<audio id="bg-music" loop><source src="musica.mp3" type="audio/mpeg"></audio>
 
 <!-- ===================== PAINEL ADMIN ===================== -->
 <div id="admin-overlay" class="admin-overlay hidden">
-    <!-- LOGIN -->
     <div id="admin-login" class="admin-box">
         <h2>🔐 Faça login:</h2>
         <p>Digite a senha para entrar</p>
@@ -213,37 +286,39 @@
         </div>
         <p id="admin-erro" class="admin-erro hidden">Senha incorreta ❌</p>
     </div>
-
-    <!-- PAINEL PRINCIPAL -->
     <div id="admin-painel" class="admin-box hidden">
         <div class="admin-header">
             <h2>⚙️ Painel de edição</h2>
             <button class="btn-cancel" onclick="fecharAdmin()">✕ Fechar</button>
         </div>
-
-        <!-- ABAS -->
         <div class="admin-tabs">
             <button class="tab-btn active" onclick="abrirAba('aba-foto')">📸 Fotos</button>
-            <button class="tab-btn" onclick="abrirAba('aba-data')">🗓️ Datas</button>
+            <button class="tab-btn" onclick="abrirAba('aba-video')">🎥 Vídeos</button>
+            <button class="tab-btn" onclick="abrirAba('aba-data')">📜 Datas</button>
             <button class="tab-btn" onclick="abrirAba('aba-diario')">📖 Diário</button>
         </div>
-
-        <!-- ABA: FOTOS -->
         <div id="aba-foto" class="admin-aba">
             <h3>Adicionar foto à galeria</h3>
-            <label>URL da foto (Google Drive, Imgur, etc.)</label>
+            <label>URL da foto</label>
             <input type="url" id="foto-url" placeholder="https://..." />
-            <label>Ou selecione do seu dispositivo</label>
+            <label>Ou selecione do dispositivo</label>
             <input type="file" id="foto-file" accept="image/*" />
             <label>Legenda (opcional)</label>
             <input type="text" id="foto-legenda" placeholder="Uma memória especial..." />
             <button onclick="adicionarFoto()">➕ Adicionar foto</button>
-
             <h3 style="margin-top:24px">Fotos adicionadas</h3>
             <div id="admin-fotos-lista" class="admin-lista"></div>
         </div>
-
-        <!-- ABA: DATAS -->
+        <div id="aba-video" class="admin-aba hidden">
+            <h3>Adicionar vídeo</h3>
+            <label>URL do vídeo (link direto .mp4)</label>
+            <input type="url" id="vid-url" placeholder="https://..." />
+            <label>Legenda (opcional)</label>
+            <input type="text" id="vid-legenda" placeholder="Nossa aventura em..." />
+            <button onclick="adicionarVideo()">➕ Adicionar vídeo</button>
+            <h3 style="margin-top:24px">Vídeos adicionados</h3>
+            <div id="admin-videos-lista" class="admin-lista"></div>
+        </div>
         <div id="aba-data" class="admin-aba hidden">
             <h3>Adicionar data especial</h3>
             <label>Emoji</label>
@@ -255,12 +330,9 @@
             <label>Descrição</label>
             <input type="text" id="data-desc" placeholder="Foi incrível! ✨" />
             <button onclick="adicionarData()">➕ Adicionar data</button>
-
             <h3 style="margin-top:24px">Datas adicionadas</h3>
             <div id="admin-datas-lista" class="admin-lista"></div>
         </div>
-
-        <!-- ABA: DIÁRIO -->
         <div id="aba-diario" class="admin-aba hidden">
             <h3>Adicionar entrada no diário</h3>
             <label>Data da memória</label>
@@ -272,13 +344,12 @@
             <label>Ou selecione do dispositivo (opcional)</label>
             <input type="file" id="diario-foto-file" accept="image/*" />
             <button onclick="adicionarEntradaDiario()">➕ Adicionar memória</button>
-
             <h3 style="margin-top:24px">Memórias adicionadas</h3>
             <div id="admin-diario-lista" class="admin-lista"></div>
         </div>
     </div>
 </div>
-<script src="script.js"></script>
 
+<script src="script.js"></script>
 </body>
 </html>
