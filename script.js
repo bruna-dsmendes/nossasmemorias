@@ -111,6 +111,7 @@ function buildCarousel() {
     updateCarousel();
 }
 
+
 function buildDots(containerId, total, spv, onClick) {
     const el = document.getElementById(containerId);
     el.innerHTML = '';
