@@ -24,7 +24,7 @@
         <div class="letter-ornament">✦ ·· HOGWARTS ·· ✦</div>
         <h1>Pra que a gente não perca as memórias</h1>
         <div class="letter-ornament">— ✦ —</div>
-        <h2> Que esse seja o Pensieve de positividade e amor que nos motive a seguir nos escolhendo, mesmo em dias ruins!</h2>
+        <h2>Que esse seja o Pensieve de positividade e amor que nos motive a seguir nos escolhendo, mesmo em dias ruins!</h2>
         <p>Sou muito feliz por ter você na minha vida, obrigada por me aturar, e que mantenha na sua cabeça a ideia de continuar comigo rs.
         Obrigada por todas as aventuras, por todos os boras, e por todas as vezes que me deu espaço para assimilar tudo que eu estava sentindo. Obrigada por entender minha maluquice, meus exageros, meus surtos repentinos, meus gostos totalmente diferentes dos seus, e meu gosto por só querer jogar guitarhero quando você quer me mostrar o mundo completo dos jogos online</p>
         <p class="hp-quote"><em>"Wit beyond measure is man's greatest treasure."</em><br><small>— Corvinal</small></p>
@@ -39,230 +39,270 @@
     <div class="menu-logo">⚡ Nós dois</div>
     <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
     <ul class="menu-links" id="menu-links">
-        <li><a href="#inicio">🏰 Início</a></li>
-        <li><a href="#momentos">🖼️ Momentos</a></li>
-        <li><a href="#videos">🎞️ Vídeos</a></li>
-        <li><a href="#datas">📜 Crônicas</a></li>
-        <li><a href="#diario">📖 Diário</a></li>
+        <li><a href="#" class="nav-link active" data-page="inicio">🏰 Início</a></li>
+        <li><a href="#" class="nav-link" data-page="momentos">🖼️ Momentos</a></li>
+        <li><a href="#" class="nav-link" data-page="videos">🎞️ Vídeos</a></li>
+        <li><a href="#" class="nav-link" data-page="datas">📜 Crônicas</a></li>
+        <li><a href="#" class="nav-link" data-page="diario">📖 Diário</a></li>
     </ul>
 </nav>
 
-<!-- ===================== HEADER ===================== -->
-<header id="inicio">
-    <div class="header-houses">
-        <span class="house-badge slytherin">🐍<br><small>Sonserina</small></span>
-        <div class="header-center">
+<!-- ===================== PÁGINAS ===================== -->
+<div id="app">
+
+    <!-- PÁGINA: INÍCIO -->
+    <div class="page active" id="page-inicio">
+        <header>
             <div class="header-bolt">⚡</div>
             <h1>Sobre nós dois</h1>
             <p class="header-sub">Bruxos dispostos a toda magia que trouxer felicidade!</p>
             <div class="contador" id="contador"></div>
-        </div>
-        <span class="house-badge ravenclaw">🦅<br><small>Corvinal</small></span>
-    </div>
-    <div class="header-divider">🐍 &nbsp;·&nbsp; ⚡ &nbsp;·&nbsp; 🦅 &nbsp;·&nbsp; ✨ &nbsp;·&nbsp; 🐍</div>
-</header>
+            <div class="header-divider">🐍 &nbsp;·&nbsp; ⚡ &nbsp;·&nbsp; 🦅 &nbsp;·&nbsp; ✨ &nbsp;·&nbsp; 🐍</div>
+        </header>
 
-<!-- ===================== GALERIA ===================== -->
-<section class="gallery" id="momentos">
-    <div class="secao-titulo">
-        <div class="secao-ornamento slytherin-color">🐍</div>
-        <h2>Retratos encantados</h2>
-        <div class="secao-ornamento ravenclaw-color">🦅</div>
-    </div>
-    <p class="secao-subtitulo">Nossas memórias imortalizadas como pinturas de Hogwarts ✨</p>
-
-    <div class="carousel-wrapper">
-        <button class="carousel-btn carousel-prev" id="carousel-prev" aria-label="Anterior">&#8249;</button>
-        <div class="carousel-track-container">
-            <div class="carousel-track" id="carousel-track"></div>
-        </div>
-        <button class="carousel-btn carousel-next" id="carousel-next" aria-label="Próxima">&#8250;</button>
-    </div>
-    <div class="carousel-dots" id="carousel-dots"></div>
-    <p class="carousel-hint">Clique em qualquer retrato para contemplar ✨</p>
-
-    <div id="photo-grid" style="display:none">
-        <img src="foto1.jpg"  alt="Lanchinho em familia"  onerror="this.dataset.broken='1'">
-        <img src="foto2.jpg"  alt="Bigodão zoado"  onerror="this.dataset.broken='1'">
-        <img src="foto3.jpg"  alt="Fortaleza / CE"  onerror="this.dataset.broken='1'">
-        <img src="foto4.jpg"  alt="Academia a força"  onerror="this.dataset.broken='1'">
-        <img src="foto5.jpg"  alt="Um milhozin na praia"  onerror="this.dataset.broken='1'">
-        <img src="foto6.jpg"  alt="Piscinando"  onerror="this.dataset.broken='1'">
-        <img src="foto7.jpg"  alt="Dia de make rs"  onerror="this.dataset.broken='1'">
-        <img src="foto8.jpg"  alt="MilkShake em Pacajus"  onerror="this.dataset.broken='1'">
-        <img src="foto9.jpg"  alt="Sonserina&Convinal"  onerror="this.dataset.broken='1'">
-        <img src="foto10.jpg" alt="Festinha junina" onerror="this.dataset.broken='1'">
-        <img src="foto11.jpg" alt="Passeio no parque" onerror="this.dataset.broken='1'">
-        <img src="foto12.jpg" alt="Thomas perdeu o medo de praiar" onerror="this.dataset.broken='1'">
-        <img src="foto13.jpg" alt="Praiou" onerror="this.dataset.broken='1'">
-        <img src="foto14.jpg" alt="FCaminhada&Açai" onerror="this.dataset.broken='1'">
-        <img src="foto15.jpg" alt="Boliche da vergonha" onerror="this.dataset.broken='1'">
-        <img src="foto16.jpg" alt="Ganhei flores" onerror="this.dataset.broken='1'">
-        <img src="foto17.jpg" alt="Praiou em dia frio" onerror="this.dataset.broken='1'">
-        <img src="foto18.jpg" alt="Karoake" onerror="this.dataset.broken='1'">
-        <img src="foto19.jpg" alt="Mais academia" onerror="this.dataset.broken='1'">
-        <img src="foto20.jpg" alt="Visita da sua mãe rs" onerror="this.dataset.broken='1'">
-        <img src="foto21.jpg" alt="3 praias: 1 dia" onerror="this.dataset.broken='1'">
-        <img src="foto22.jpg" alt="Milkshake e jogos" onerror="this.dataset.broken='1'">
-        <img src="foto23.jpg" alt="Caminhadinha" onerror="this.dataset.broken='1'">
-        <img src="foto24.jpg" alt="Barzinho" onerror="this.dataset.broken='1'">
-        <img src="foto25.jpg" alt="Zoo Sorocaba" onerror="this.dataset.broken='1'">
-        <img src="foto26.jpg" alt="Foto casal 26" onerror="this.dataset.broken='1'">
-        <img src="foto27.jpg" alt="Foto casal 27" onerror="this.dataset.broken='1'">
-        <img src="foto28.jpg" alt="Outback" onerror="this.dataset.broken='1'">
-        <img src="foto29.jpg" alt="Dinoos" onerror="this.dataset.broken='1'">
-        <img src="foto30.jpg" alt="Cidade das abelhas" onerror="this.dataset.broken='1'">
-        <img src="foto31.jpg" alt="Guitar Hero" onerror="this.dataset.broken='1'">
-        <img src="foto32.jpg" alt="São Bartolomeu/MG" onerror="this.dataset.broken='1'">
-        <img src="foto33.jpg" alt="Jogo romantico" onerror="this.dataset.broken='1'">
-        <img src="foto34.jpg" alt="Praia deserta" onerror="this.dataset.broken='1'">
-        <img src="foto35.jpg" alt="Joguinhos" onerror="this.dataset.broken='1'">
-        <img src="foto36.jpg" alt="Eu amei esse dia" onerror="this.dataset.broken='1'">
-        <img src="foto37.jpg" alt="Pedido de namoro" onerror="this.dataset.broken='1'">
-        <img src="foto38.jpg" alt="Ganhei uma chave depois de..." onerror="this.dataset.broken='1'">
-        <img src="foto39.jpg" alt="Conversar com a psico kk" onerror="this.dataset.broken='1'">
-    </div>
-</section>
-
-<!-- ===================== LIGHTBOX FOTOS ===================== -->
-<div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
-    <button class="lb-close" id="lb-close" aria-label="Fechar">✕</button>
-    <button class="lb-nav lb-prev" id="lb-prev" aria-label="Anterior">&#8249;</button>
-    <div class="lb-img-wrap">
-        <img id="lb-img" src="" alt="Foto ampliada">
-        <div class="lb-legenda" id="lb-legenda"></div>
-        <div class="lb-counter" id="lb-counter"></div>
-    </div>
-    <button class="lb-nav lb-next" id="lb-next" aria-label="Próxima">&#8250;</button>
-</div>
-
-<!-- ===================== VÍDEOS ===================== -->
-<section class="video-section" id="videos">
-    <div class="secao-titulo">
-        <div class="secao-ornamento ravenclaw-color">🦅</div>
-        <h2>Pensieve de memórias</h2>
-        <div class="secao-ornamento slytherin-color">🐍</div>
-    </div>
-    <p class="secao-subtitulo">Memórias guardadas como no Pensieve de Dumbledore 🎥</p>
-
-    <div class="carousel-wrapper">
-        <button class="carousel-btn carousel-prev" id="vid-prev" aria-label="Anterior">&#8249;</button>
-        <div class="carousel-track-container">
-            <div class="carousel-track" id="vid-track"></div>
-        </div>
-        <button class="carousel-btn carousel-next" id="vid-next" aria-label="Próxima">&#8250;</button>
-    </div>
-    <div class="carousel-dots" id="vid-dots"></div>
-    <p class="carousel-hint">Clique para mergulhar na memória 🔮</p>
-
-    <div id="video-grid" style="display:none">
-        <video data-src="video1.mp4"  data-legenda="Dia de bolhas"   muted preload="metadata"></video>
-        <video data-src="video.mp4"   data-legenda="Casamento do J&K"  muted preload="metadata"></video>
-        <video data-src="video2.mp4"  data-legenda="Viagem - Socorro/SP" muted preload="metadata"></video>
-        <video data-src="video3.mp4"  data-legenda="Shopping atoa"  muted preload="metadata"></video>
-        <video data-src="video4.mp4"  data-legenda="Boliche"   muted preload="metadata"></video>
-        <video data-src="video5.mp4"  data-legenda="Caminhadas"  muted preload="metadata"></video>
-        <video data-src="video6.mp4"  data-legenda="O pedido de namoro" muted preload="metadata"></video>
-        <video data-src="video7.mp4"  data-legenda="Paz em Barbacena" muted preload="metadata"></video>
-        <video data-src="video8.mp4"  data-legenda="Diz que sabe..."  muted preload="metadata"></video>
-        <video data-src="video10.mp4" data-legenda="Meus meninos"   muted preload="metadata"></video>
-        <video data-src="video11.mp4" data-legenda="niver de 34"  muted preload="metadata"></video>
-        <video data-src="video12.mp4" data-legenda="Versado em música" muted preload="metadata"></video>
-    </div>
-</section>
-
-<!-- ===================== LIGHTBOX VÍDEO ===================== -->
-<div id="vid-lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
-    <button class="lb-close" id="vlb-close" aria-label="Fechar">✕</button>
-    <button class="lb-nav lb-prev" id="vlb-prev" aria-label="Anterior">&#8249;</button>
-    <div class="lb-img-wrap">
-        <video id="vlb-video" controls playsinline>Seu navegador não suporta vídeos.</video>
-        <div class="lb-legenda" id="vlb-legenda"></div>
-        <div class="lb-counter" id="vlb-counter"></div>
-    </div>
-    <button class="lb-nav lb-next" id="vlb-next" aria-label="Próxima">&#8250;</button>
-</div>
-
-<!-- ===================== DATAS ===================== -->
-<section id="datas">
-    <div class="secao-titulo">
-        <div class="secao-ornamento slytherin-color">🐍</div>
-        <h2>Crônicas do nosso reino</h2>
-        <div class="secao-ornamento ravenclaw-color">🦅</div>
-    </div>
-    <p class="secao-subtitulo">Algumas datas que marcaram a nossa história ❤️</p>
-    <div class="datas-grid" id="datas-grid">
-        <div class="data-card slytherin-card">
-            <div class="data-emoji">💬</div>
-            <div class="data-info">
-                <span class="data-titulo">Nossa primeira conversa</span>
-                <span class="data-data">26 de abril de 2024</span>
-                <span class="data-desc">Eu disse que você estava dando em cima de mim e me chamaram de doida rs</span>
+        <!-- Cards de navegação rápida -->
+        <div class="home-cards">
+            <div class="home-card" onclick="navegarPara('momentos')">
+                <div class="home-card-icon">🖼️</div>
+                <div class="home-card-titulo">Retratos encantados</div>
+                <div class="home-card-sub">Nossas fotos juntos</div>
+            </div>
+            <div class="home-card" onclick="navegarPara('videos')">
+                <div class="home-card-icon">🎞️</div>
+                <div class="home-card-titulo">Pensieve</div>
+                <div class="home-card-sub">Vídeos das nossas memórias</div>
+            </div>
+            <div class="home-card" onclick="navegarPara('datas')">
+                <div class="home-card-icon">📜</div>
+                <div class="home-card-titulo">Crônicas</div>
+                <div class="home-card-sub">Datas especiais do nosso reino</div>
+            </div>
+            <div class="home-card" onclick="navegarPara('diario')">
+                <div class="home-card-icon">📖</div>
+                <div class="home-card-titulo">Diário encantado</div>
+                <div class="home-card-sub">Memórias escritas com amor</div>
             </div>
         </div>
-        <div class="data-card ravenclaw-card">
-            <div class="data-emoji">💑</div>
-            <div class="data-info">
-                <span class="data-titulo">A gente se beijou...</span>
-                <span class="data-data">27 de abril de 2024</span>
-                <span class="data-desc">O dia que tudo começou 🥹</span>
+
+        <footer>
+            <div class="footer-houses">🐍 &nbsp; ⚡ &nbsp; 🦅</div>
+            <p class="footer-quote">"Until the very end."</p>
+            <p>Que tenhamos muitas e muitas histórias para contar e guardar ❤️</p>
+            <span id="admin-trigger" title="admin" style="cursor:pointer;opacity:0.2;font-size:0.7em;user-select:none;">⚙️</span>
+        </footer>
+    </div>
+
+    <!-- PÁGINA: MOMENTOS (FOTOS) -->
+    <div class="page" id="page-momentos">
+        <div class="page-inner">
+            <div class="secao-titulo">
+                <div class="secao-ornamento slytherin-color">🐍</div>
+                <h2>Retratos encantados</h2>
+                <div class="secao-ornamento ravenclaw-color">🦅</div>
             </div>
-        </div>
-        <div class="data-card slytherin-card">
-            <div class="data-emoji">💍</div>
-            <div class="data-info">
-                <span class="data-titulo">Você me pediu em namoro 🥹</span>
-                <span class="data-data">30 de maio de 2024</span>
-                <span class="data-desc">O dia que eu pensei "esse menino é doido"</span>
+            <p class="secao-subtitulo">Nossas memórias imortalizadas como pinturas de Hogwarts ✨</p>
+
+            <div class="carousel-wrapper">
+                <button class="carousel-btn carousel-prev" id="carousel-prev" aria-label="Anterior">&#8249;</button>
+                <div class="carousel-track-container">
+                    <div class="carousel-track" id="carousel-track"></div>
+                </div>
+                <button class="carousel-btn carousel-next" id="carousel-next" aria-label="Próxima">&#8250;</button>
             </div>
-        </div>
-        <div class="data-card slytherin-card">
-            <div class="data-emoji">💝</div>
-            <div class="data-info">
-                <span class="data-titulo">Dia dos Namorados</span>
-                <span class="data-data">12 de junho 2025</span>
-                <span class="data-desc">Fizemos a nossa primeira viagem além de MG/SP ❤️</span>
-            </div>
-        </div>
-        <div class="data-card ravenclaw-card">
-            <div class="data-emoji">🎄</div>
-            <div class="data-info">
-                <span class="data-titulo">Nosso primeiro fim de ano como namorados</span>
-                <span class="data-data">25 de dezembro de 2024</span>
-                <span class="data-desc">A primeira de muitas celebrações ✨</span>
-            </div>
-        </div>
-        <div class="data-card slytherin-card">
-            <div class="data-emoji">🗺️</div>
-            <div class="data-info">
-                <span class="data-titulo">Nossa primeira viagem com as crianças ✨</span>
-                <span class="data-data">18 de janeiro de 2026</span>
-                <span class="data-desc">Que loucura divertida 🥂</span>
+            <div class="carousel-dots" id="carousel-dots"></div>
+            <p class="carousel-hint">Clique em qualquer retrato para contemplar ✨</p>
+
+            <div id="photo-grid" style="display:none">
+                <img src="foto1.jpg"  alt="Lanchinho em familia"  onerror="this.dataset.broken='1'">
+                <img src="foto2.jpg"  alt="Bigodão zoado"  onerror="this.dataset.broken='1'">
+                <img src="foto3.jpg"  alt="Fortaleza / CE"  onerror="this.dataset.broken='1'">
+                <img src="foto4.jpg"  alt="Academia a força"  onerror="this.dataset.broken='1'">
+                <img src="foto5.jpg"  alt="Um milhozin na praia"  onerror="this.dataset.broken='1'">
+                <img src="foto6.jpg"  alt="Piscinando"  onerror="this.dataset.broken='1'">
+                <img src="foto7.jpg"  alt="Dia de make rs"  onerror="this.dataset.broken='1'">
+                <img src="foto8.jpg"  alt="MilkShake em Pacajus"  onerror="this.dataset.broken='1'">
+                <img src="foto9.jpg"  alt="Sonserina&Convinal"  onerror="this.dataset.broken='1'">
+                <img src="foto10.jpg" alt="Festinha junina" onerror="this.dataset.broken='1'">
+                <img src="foto11.jpg" alt="Passeio no parque" onerror="this.dataset.broken='1'">
+                <img src="foto12.jpg" alt="Thomas perdeu o medo de praiar" onerror="this.dataset.broken='1'">
+                <img src="foto13.jpg" alt="Praiou" onerror="this.dataset.broken='1'">
+                <img src="foto14.jpg" alt="FCaminhada&Açai" onerror="this.dataset.broken='1'">
+                <img src="foto15.jpg" alt="Boliche da vergonha" onerror="this.dataset.broken='1'">
+                <img src="foto16.jpg" alt="Ganhei flores" onerror="this.dataset.broken='1'">
+                <img src="foto17.jpg" alt="Praiou em dia frio" onerror="this.dataset.broken='1'">
+                <img src="foto18.jpg" alt="Karoake" onerror="this.dataset.broken='1'">
+                <img src="foto19.jpg" alt="Mais academia" onerror="this.dataset.broken='1'">
+                <img src="foto20.jpg" alt="Visita da sua mãe rs" onerror="this.dataset.broken='1'">
+                <img src="foto21.jpg" alt="3 praias: 1 dia" onerror="this.dataset.broken='1'">
+                <img src="foto22.jpg" alt="Milkshake e jogos" onerror="this.dataset.broken='1'">
+                <img src="foto23.jpg" alt="Caminhadinha" onerror="this.dataset.broken='1'">
+                <img src="foto24.jpg" alt="Barzinho" onerror="this.dataset.broken='1'">
+                <img src="foto25.jpg" alt="Zoo Sorocaba" onerror="this.dataset.broken='1'">
+                <img src="foto26.jpg" alt="Foto casal 26" onerror="this.dataset.broken='1'">
+                <img src="foto27.jpg" alt="Foto casal 27" onerror="this.dataset.broken='1'">
+                <img src="foto28.jpg" alt="Outback" onerror="this.dataset.broken='1'">
+                <img src="foto29.jpg" alt="Dinoos" onerror="this.dataset.broken='1'">
+                <img src="foto30.jpg" alt="Cidade das abelhas" onerror="this.dataset.broken='1'">
+                <img src="foto31.jpg" alt="Guitar Hero" onerror="this.dataset.broken='1'">
+                <img src="foto32.jpg" alt="São Bartolomeu/MG" onerror="this.dataset.broken='1'">
+                <img src="foto33.jpg" alt="Jogo romantico" onerror="this.dataset.broken='1'">
+                <img src="foto34.jpg" alt="Praia deserta" onerror="this.dataset.broken='1'">
+                <img src="foto35.jpg" alt="Joguinhos" onerror="this.dataset.broken='1'">
+                <img src="foto36.jpg" alt="Eu amei esse dia" onerror="this.dataset.broken='1'">
+                <img src="foto37.jpg" alt="Pedido de namoro" onerror="this.dataset.broken='1'">
+                <img src="foto38.jpg" alt="Ganhei uma chave depois de..." onerror="this.dataset.broken='1'">
+                <img src="foto39.jpg" alt="Conversar com a psico kk" onerror="this.dataset.broken='1'">
             </div>
         </div>
     </div>
-</section>
 
-<!-- ===================== DIÁRIO ===================== -->
-<section id="diario">
-    <div class="secao-titulo">
-        <div class="secao-ornamento ravenclaw-color">🦅</div>
-        <h2>Diário encantado</h2>
-        <div class="secao-ornamento slytherin-color">🐍</div>
+    <!-- LIGHTBOX FOTOS -->
+    <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+        <button class="lb-close" id="lb-close" aria-label="Fechar">✕</button>
+        <button class="lb-nav lb-prev" id="lb-prev" aria-label="Anterior">&#8249;</button>
+        <div class="lb-img-wrap">
+            <img id="lb-img" src="" alt="Foto ampliada">
+            <div class="lb-legenda" id="lb-legenda"></div>
+            <div class="lb-counter" id="lb-counter"></div>
+        </div>
+        <button class="lb-nav lb-next" id="lb-next" aria-label="Próxima">&#8250;</button>
     </div>
-    <p class="secao-subtitulo">Memórias que vou guardando ao longo do tempo sobre nós ❤️</p>
-    <div class="diario-lista" id="diario-lista">
-        <p class="diario-vazio" id="diario-vazio">As memórias que você adicionar aparecerão aqui ✨</p>
-    </div>
-</section>
 
-<!-- ===================== FOOTER ===================== -->
-<footer>
-    <div class="footer-houses">🐍 &nbsp; ⚡ &nbsp; 🦅</div>
-    <p class="footer-quote">"Until the very end."</p>
-    <p>Que tenhamos muitas e muitas histórias para contar e guardar ❤️</p>
-    <span id="admin-trigger" title="admin" style="cursor:pointer;opacity:0.2;font-size:0.7em;user-select:none;">⚙️</span>
-</footer>
+    <!-- PÁGINA: VÍDEOS -->
+    <div class="page" id="page-videos">
+        <div class="page-inner">
+            <div class="secao-titulo">
+                <div class="secao-ornamento ravenclaw-color">🦅</div>
+                <h2>Pensieve de memórias</h2>
+                <div class="secao-ornamento slytherin-color">🐍</div>
+            </div>
+            <p class="secao-subtitulo">Memórias guardadas como no Pensieve de Dumbledore 🎥</p>
+
+            <div class="carousel-wrapper">
+                <button class="carousel-btn carousel-prev" id="vid-prev" aria-label="Anterior">&#8249;</button>
+                <div class="carousel-track-container">
+                    <div class="carousel-track" id="vid-track"></div>
+                </div>
+                <button class="carousel-btn carousel-next" id="vid-next" aria-label="Próxima">&#8250;</button>
+            </div>
+            <div class="carousel-dots" id="vid-dots"></div>
+            <p class="carousel-hint">Clique para mergulhar na memória 🔮</p>
+
+            <div id="video-grid" style="display:none">
+                <video data-src="video1.mp4"  data-legenda="Dia de bolhas" muted preload="metadata"></video>
+                <video data-src="video.mp4"   data-legenda="Casamento do J&K" muted preload="metadata"></video>
+                <video data-src="video2.mp4"  data-legenda="Viagem - Socorro/SP" muted preload="metadata"></video>
+                <video data-src="video3.mp4"  data-legenda="Shopping atoa" muted preload="metadata"></video>
+                <video data-src="video4.mp4"  data-legenda="Boliche" muted preload="metadata"></video>
+                <video data-src="video5.mp4"  data-legenda="Caminhadas" muted preload="metadata"></video>
+                <video data-src="video6.mp4"  data-legenda="O pedido de namoro" muted preload="metadata"></video>
+                <video data-src="video7.mp4"  data-legenda="Paz em Barbacena" muted preload="metadata"></video>
+                <video data-src="video8.mp4"  data-legenda="Memória IX" muted preload="metadata"></video>
+                <video data-src="video10.mp4" data-legenda="Memória X" muted preload="metadata"></video>
+                <video data-src="video11.mp4" data-legenda="Memória XI" muted preload="metadata"></video>
+                <video data-src="video12.mp4" data-legenda="Memória XII" muted preload="metadata"></video>
+            </div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX VÍDEO -->
+    <div id="vid-lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+        <button class="lb-close" id="vlb-close" aria-label="Fechar">✕</button>
+        <button class="lb-nav lb-prev" id="vlb-prev" aria-label="Anterior">&#8249;</button>
+        <div class="lb-img-wrap">
+            <video id="vlb-video" controls playsinline>Seu navegador não suporta vídeos.</video>
+            <div class="lb-legenda" id="vlb-legenda"></div>
+            <div class="lb-counter" id="vlb-counter"></div>
+        </div>
+        <button class="lb-nav lb-next" id="vlb-next" aria-label="Próxima">&#8250;</button>
+    </div>
+
+    <!-- PÁGINA: DATAS -->
+    <div class="page" id="page-datas">
+        <div class="page-inner">
+            <div class="secao-titulo">
+                <div class="secao-ornamento slytherin-color">🐍</div>
+                <h2>Crônicas do nosso reino</h2>
+                <div class="secao-ornamento ravenclaw-color">🦅</div>
+            </div>
+            <p class="secao-subtitulo">Cada data que marcou a nossa história ❤️</p>
+            <div class="datas-grid" id="datas-grid">
+                <div class="data-card slytherin-card">
+                    <div class="data-emoji">💬</div>
+                    <div class="data-info">
+                        <span class="data-titulo">Nossa primeira conversa</span>
+                        <span class="data-data">26 de abril de 2024</span>
+                        <span class="data-desc">Eu disse que você estava dando em cima de mim e me chamaram de doida rs</span>
+                    </div>
+                </div>
+                <div class="data-card ravenclaw-card">
+                    <div class="data-emoji">💑</div>
+                    <div class="data-info">
+                        <span class="data-titulo">A gente se beijou...</span>
+                        <span class="data-data">27 de abril de 2024</span>
+                        <span class="data-desc">O dia que tudo começou 🥹</span>
+                    </div>
+                </div>
+                <div class="data-card slytherin-card">
+                    <div class="data-emoji">💍</div>
+                    <div class="data-info">
+                        <span class="data-titulo">Você me pediu em namoro 🥹</span>
+                        <span class="data-data">30 de maio de 2024</span>
+                        <span class="data-desc">O dia que eu pensei "esse menino é doido"</span>
+                    </div>
+                </div>
+                <div class="data-card ravenclaw-card">
+                    <div class="data-emoji">🎂</div>
+                    <div class="data-info">
+                        <span class="data-titulo">Seu aniversário</span>
+                        <span class="data-data">14 de maio</span>
+                        <span class="data-desc">O dia em que o mundo ganhou você!</span>
+                    </div>
+                </div>
+                <div class="data-card slytherin-card">
+                    <div class="data-emoji">💝</div>
+                    <div class="data-info">
+                        <span class="data-titulo">Dia dos Namorados</span>
+                        <span class="data-data">12 de junho 2025</span>
+                        <span class="data-desc">Fizemos a nossa primeira viagem além de MG/SP ❤️</span>
+                    </div>
+                </div>
+                <div class="data-card ravenclaw-card">
+                    <div class="data-emoji">🎄</div>
+                    <div class="data-info">
+                        <span class="data-titulo">Nosso primeiro fim de ano como namorados</span>
+                        <span class="data-data">25 de dezembro de 2024</span>
+                        <span class="data-desc">A primeira de muitas celebrações ✨</span>
+                    </div>
+                </div>
+                <div class="data-card slytherin-card">
+                    <div class="data-emoji">🗺️</div>
+                    <div class="data-info">
+                        <span class="data-titulo">Nossa primeira viagem longa com as crianças ✨</span>
+                        <span class="data-data">18 de janeiro de 2026</span>
+                        <span class="data-desc">Que loucura divertida 🥂</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PÁGINA: DIÁRIO -->
+    <div class="page" id="page-diario">
+        <div class="page-inner">
+            <div class="secao-titulo">
+                <div class="secao-ornamento ravenclaw-color">🦅</div>
+                <h2>Diário encantado</h2>
+                <div class="secao-ornamento slytherin-color">🐍</div>
+            </div>
+            <p class="secao-subtitulo">Memórias que vou guardando ao longo do tempo sobre nós ❤️</p>
+            <div class="diario-lista" id="diario-lista">
+                <p class="diario-vazio" id="diario-vazio">As memórias que você adicionar aparecerão aqui ✨</p>
+            </div>
+        </div>
+    </div>
+
+</div><!-- fim #app -->
 
 <audio id="bg-music" loop><source src="musica.mp3" type="audio/mpeg"></audio>
 
@@ -342,6 +382,7 @@
     </div>
 </div>
 
+<script src="config.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

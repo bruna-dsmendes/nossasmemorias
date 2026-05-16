@@ -13,12 +13,42 @@ document.getElementById('btn-abrir').addEventListener('click', function () {
 });
 
 // =============================================
-// MENU HAMBURGUER
+// NAVEGAÇÃO POR PÁGINAS
 // =============================================
 const menuToggle = document.getElementById('menu-toggle');
 const menuLinks  = document.getElementById('menu-links');
 menuToggle.addEventListener('click', () => menuLinks.classList.toggle('aberto'));
-menuLinks.querySelectorAll('a').forEach(l => l.addEventListener('click', () => menuLinks.classList.remove('aberto')));
+
+function navegarPara(pageId) {
+    // Esconde todas as páginas
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    // Mostra a página alvo
+    const target = document.getElementById('page-' + pageId);
+    if (target) {
+        target.classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    // Atualiza link ativo no menu
+    document.querySelectorAll('.nav-link').forEach(l => {
+        l.classList.toggle('active', l.dataset.page === pageId);
+    });
+    // Fecha menu mobile
+    menuLinks.classList.remove('aberto');
+
+    // Rebuilda carrosseis ao entrar na página (garante dimensionamento correto)
+    if (pageId === 'momentos') { setTimeout(buildCarousel, 50); }
+    if (pageId === 'videos')   { setTimeout(buildVidCarousel, 50); }
+    if (pageId === 'diario')   { renderDiario(); }
+    if (pageId === 'datas')    { renderDatas(); }
+}
+
+// Clique nos links do menu
+document.querySelectorAll('.nav-link').forEach(link => {
+    link.addEventListener('click', e => {
+        e.preventDefault();
+        navegarPara(link.dataset.page);
+    });
+});
 
 // =============================================
 // CONTADOR

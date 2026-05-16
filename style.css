@@ -152,38 +152,14 @@ header {
     background: linear-gradient(180deg, #060d06 0%, #080c14 40%, #060d06 100%);
     border-bottom: 1px solid;
     border-image: linear-gradient(90deg, var(--sly-verde-claro), var(--rav-bronze), var(--sly-verde-claro)) 1;
-    padding: 110px 20px 70px;
+    padding: 90px 20px 50px;
     scroll-margin-top: 60px;
     position: relative; z-index: 1;
 }
 
-.header-houses { display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: nowrap; }
+50%{box-shadow:0 0 30px rgba(42,122,90,0.7);} }
+50%{box-shadow:0 0 30px rgba(42,74,128,0.8);} }
 
-.house-badge {
-    display: flex; flex-direction: row; align-items: center; gap: 8px;
-    font-size: 1.6em; padding: 10px 14px;
-    border-radius: 6px; font-family: 'Cinzel', serif;
-    white-space: nowrap;
-}
-.house-badge small { font-size: 0.38em; letter-spacing: 2px; margin-top: 0; }
-.house-badge.slytherin {
-    background: linear-gradient(160deg, rgba(26,71,42,0.5), rgba(13,35,21,0.8));
-    border: 1px solid var(--sly-verde-claro);
-    box-shadow: 0 0 20px rgba(26,71,42,0.4), inset 0 0 20px rgba(0,0,0,0.4);
-    color: var(--sly-prata-claro);
-    animation: badge-glow-sly 3s ease-in-out infinite;
-}
-.house-badge.ravenclaw {
-    background: linear-gradient(160deg, rgba(14,26,64,0.5), rgba(7,13,32,0.8));
-    border: 1px solid var(--rav-azul-brilho);
-    box-shadow: 0 0 20px rgba(14,26,64,0.6), inset 0 0 20px rgba(0,0,0,0.4);
-    color: var(--rav-bronze-claro);
-    animation: badge-glow-rav 3s ease-in-out infinite;
-}
-@keyframes badge-glow-sly { 0%,100%{box-shadow:0 0 15px rgba(26,71,42,0.4);} 50%{box-shadow:0 0 30px rgba(42,122,90,0.7);} }
-@keyframes badge-glow-rav { 0%,100%{box-shadow:0 0 15px rgba(14,26,64,0.5);} 50%{box-shadow:0 0 30px rgba(42,74,128,0.8);} }
-
-.header-center { flex: 1; min-width: 0; max-width: 420px; }
 .header-bolt { font-size: 3.5em; animation: bolt-pulse 2s ease-in-out infinite; filter: drop-shadow(0 0 16px rgba(255,230,100,0.8)); }
 @keyframes bolt-pulse { 0%,100%{transform:scale(1);} 50%{transform:scale(1.1);} }
 .header-sub { font-family: 'Cinzel', serif; font-style: italic; font-size: 1em; color: var(--sly-prata); margin-top: 4px; }
@@ -389,12 +365,6 @@ footer {
     .menu-links li a { font-size: 0.95em; padding: 11px 24px; display: block; text-align: left; border-bottom: 1px solid rgba(42,122,90,0.08); }
     .letter { padding: 28px 20px; }
     header  { padding: 90px 16px 50px; }
-    .header-houses { gap: 10px; flex-wrap: wrap; justify-content: center; }
-    .house-badge { font-size: 1.1em; padding: 7px 10px; gap: 6px; }
-    .house-badge small { font-size: 0.42em; }
-    .header-center { max-width: 100%; width: 100%; order: -1; margin-bottom: 4px; }
-    .house-badge.slytherin { order: 0; }
-    .house-badge.ravenclaw { order: 1; }
     .header-bolt { font-size: 2.5em; }
     .carousel-slide { flex: 0 0 100%; }
     .carousel-slide img { height: 220px; }
@@ -409,4 +379,91 @@ footer {
 }
 @media (min-width: 701px) and (max-width: 960px) {
     .carousel-slide { flex: 0 0 calc(50% - 2px); }
+}
+
+/* ===== SISTEMA DE PÁGINAS ===== */
+#app { position: relative; }
+
+.page {
+    display: none;
+    min-height: calc(100vh - 60px);
+    padding-top: 60px;
+    animation: page-in 0.35s ease;
+}
+.page.active { display: block; }
+
+@keyframes page-in {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Header (só na página início) */
+header {
+    background: linear-gradient(180deg, #060d06 0%, #080c14 40%, #060d06 100%);
+    border-bottom: 1px solid;
+    border-image: linear-gradient(90deg, var(--sly-verde-claro), var(--rav-bronze), var(--sly-verde-claro)) 1;
+    padding: 40px 20px 50px;
+    text-align: center;
+    position: relative; z-index: 1;
+}
+
+/* Página interior com padding */
+.page-inner {
+    padding: 40px 20px 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ===== CARDS DE NAVEGAÇÃO NA HOME ===== */
+.home-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    max-width: 700px;
+    margin: 40px auto 0;
+    padding: 0 20px 60px;
+}
+
+.home-card {
+    background: linear-gradient(135deg, rgba(26,71,42,0.2) 0%, rgba(14,26,64,0.2) 100%);
+    border: 1px solid rgba(42,122,90,0.3);
+    border-radius: 10px;
+    padding: 28px 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.home-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, var(--sly-verde-claro), var(--rav-azul-brilho));
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+.home-card:hover {
+    background: linear-gradient(135deg, rgba(26,71,42,0.4) 0%, rgba(14,26,64,0.35) 100%);
+    border-color: rgba(42,122,90,0.6);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.5), 0 0 20px rgba(42,122,90,0.15);
+}
+.home-card:hover::before { opacity: 1; }
+
+.home-card-icon  { font-size: 2.4em; margin-bottom: 10px; filter: drop-shadow(0 0 8px rgba(42,122,90,0.5)); }
+.home-card-titulo { font-family: 'Cinzel', serif; font-size: 0.9em; font-weight: 600; color: var(--branco-osso); letter-spacing: 1px; margin-bottom: 6px; }
+.home-card-sub   { font-family: 'Crimson Text', serif; font-style: italic; font-size: 0.85em; color: var(--sly-prata); opacity: 0.8; }
+
+/* ===== NAV LINKS COMO ABAS ===== */
+.nav-link.active { color: var(--magia2) !important; border-bottom-color: var(--sly-verde-claro) !important; }
+
+/* ===== RESPONSIVIDADE PÁGINAS ===== */
+@media (max-width: 700px) {
+    .home-cards { grid-template-columns: 1fr 1fr; gap: 12px; padding: 0 16px 40px; }
+    .home-card  { padding: 20px 12px; }
+    .home-card-icon { font-size: 1.9em; }
+    .home-card-titulo { font-size: 0.78em; }
+    .home-card-sub { font-size: 0.78em; }
+    .page-inner { padding: 28px 14px 50px; }
 }
