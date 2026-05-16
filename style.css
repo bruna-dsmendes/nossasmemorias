@@ -157,14 +157,15 @@ header {
     position: relative; z-index: 1;
 }
 
-.header-houses { display: flex; align-items: center; justify-content: center; gap: 30px; flex-wrap: wrap; }
+.header-houses { display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: nowrap; }
 
 .house-badge {
-    display: flex; flex-direction: column; align-items: center;
-    font-size: 2em; padding: 12px 16px;
+    display: flex; flex-direction: row; align-items: center; gap: 8px;
+    font-size: 1.6em; padding: 10px 14px;
     border-radius: 6px; font-family: 'Cinzel', serif;
+    white-space: nowrap;
 }
-.house-badge small { font-size: 0.28em; letter-spacing: 2px; margin-top: 4px; }
+.house-badge small { font-size: 0.38em; letter-spacing: 2px; margin-top: 0; }
 .house-badge.slytherin {
     background: linear-gradient(160deg, rgba(26,71,42,0.5), rgba(13,35,21,0.8));
     border: 1px solid var(--sly-verde-claro);
@@ -182,7 +183,7 @@ header {
 @keyframes badge-glow-sly { 0%,100%{box-shadow:0 0 15px rgba(26,71,42,0.4);} 50%{box-shadow:0 0 30px rgba(42,122,90,0.7);} }
 @keyframes badge-glow-rav { 0%,100%{box-shadow:0 0 15px rgba(14,26,64,0.5);} 50%{box-shadow:0 0 30px rgba(42,74,128,0.8);} }
 
-.header-center { flex: 1; min-width: 240px; }
+.header-center { flex: 1; min-width: 0; max-width: 420px; }
 .header-bolt { font-size: 3.5em; animation: bolt-pulse 2s ease-in-out infinite; filter: drop-shadow(0 0 16px rgba(255,230,100,0.8)); }
 @keyframes bolt-pulse { 0%,100%{transform:scale(1);} 50%{transform:scale(1.1);} }
 .header-sub { font-family: 'Cinzel', serif; font-style: italic; font-size: 1em; color: var(--sly-prata); margin-top: 4px; }
@@ -388,8 +389,13 @@ footer {
     .menu-links li a { font-size: 0.95em; padding: 11px 24px; display: block; text-align: left; border-bottom: 1px solid rgba(42,122,90,0.08); }
     .letter { padding: 28px 20px; }
     header  { padding: 90px 16px 50px; }
-    .header-houses { gap: 12px; }
-    .house-badge { font-size: 1.5em; padding: 8px 10px; }
+    .header-houses { gap: 10px; flex-wrap: wrap; justify-content: center; }
+    .house-badge { font-size: 1.1em; padding: 7px 10px; gap: 6px; }
+    .house-badge small { font-size: 0.42em; }
+    .header-center { max-width: 100%; width: 100%; order: -1; margin-bottom: 4px; }
+    .house-badge.slytherin { order: 0; }
+    .house-badge.ravenclaw { order: 1; }
+    .header-bolt { font-size: 2.5em; }
     .carousel-slide { flex: 0 0 100%; }
     .carousel-slide img { height: 220px; }
     .vid-card { height: 200px; }
